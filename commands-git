@@ -2,3 +2,4 @@ cloner un repository :  git clone [url de ton repository]
 push un fichier      :  git add [monfichier]
                         git commit -m "Message clair"
                         git push
+pull un fichier      :  git pull
