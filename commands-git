@@ -3,3 +3,5 @@ push un fichier      :  git add [monfichier]
                         git commit -m "Message clair"
                         git push
 pull un fichier      :  git pull
+créer une branche    :  git branch [le nom de ma nouvelle branche]
+changer de branche   :  git switch [le nom de la branche vers laquelle je veux passer]
